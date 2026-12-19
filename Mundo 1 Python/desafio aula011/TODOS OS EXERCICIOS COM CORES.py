@@ -1,3 +1,2 @@
 x = 'curso de python no cursoemvideo'
-print(x)
-print(x[:5])
+#Ainda não fiz esses exercícios em versão colorida
