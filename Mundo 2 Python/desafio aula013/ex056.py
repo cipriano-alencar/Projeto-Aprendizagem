@@ -26,6 +26,7 @@ for c in range(1,5):
         idademaior = idade
     if idade >= idademaior and sexo == "MASCULINO" :
         nomemaior = nome
+        idademaior = idade
     if idade < 20 and sexo == 'FEMININO' :
         mulhermenor = (mulhermenor+1)
 
