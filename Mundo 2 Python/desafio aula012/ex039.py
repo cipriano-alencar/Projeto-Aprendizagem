@@ -2,7 +2,7 @@ print('\033[1;31m-\033[m'*35)
 print('\033[1;46;30m{: ^35}\033[m'.format('DESAFIO 039'))
 print('\033[1;31m-'*35)
 print('\033[1;34mInforme seu ano de nascimento ABAIXO')
-ano = int(input('\033[1;34mAno denascimento com 4 digitos\033[1;31m: '))
+ano = int(input('\033[1;34mAno de nascimento com 4 digitos\033[1;31m: '))
 import datetime
 ano_atual = int('{}'.format(datetime.date.today().year))
 idade = abs(ano-ano_atual)

@@ -11,9 +11,10 @@ elif idade > 9 and idade <= 14 :
     print('\033[1;33mCLASSIFICAÇÃO: \033[1;34mINFANTIL')
 elif idade > 14 and idade <= 19 :
     print('\033[1;33mCLASSIFICAÇÃO:\033[1;34m JUNIOR')
-elif idade > 19 and idade <= 20 :
+elif idade > 19 and idade <= 25 :
     print('\033[1;33mCLASSIFICAÇÃO:\033[1;34m SÊNIOR')
 else:
     print('\033[1;33mCLASSIFICAÇÃO:\033[1;34m MASTER')
 
 print('\033[1;32mVocê tem\033[1;31m',idade,'\033[1;32mAnos de idade')
+

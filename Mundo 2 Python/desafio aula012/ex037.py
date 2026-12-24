@@ -1,9 +1,11 @@
 print("="*35)
 print('{: ^35}'.format('DESAFIO 037'))
 print("="*35)
-#=======================
-#      variaveis
-#=======================
+#======================================
+# não consegui fazer
+# no dia de hoje 23/12/2016
+# tive que ver a resposta do guanabara
+#======================================
 numero = int(input('Digite um numero inteiro qualquer:'))
 binario = "x"
 octal ="y"

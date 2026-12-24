@@ -4,7 +4,7 @@ print('\033[1;31m='*35)
 
 peso = float(input('\033[1;34mQual seu peso em KG\033[1;31m: '))
 altura = float(input('\033[1;34mQual sua altura em M\033[1;31m: '))
-imc = float('{:.2f}'.format(peso/(altura**2)))
+imc = float('{:.1f}'.format(peso/(altura**2)))
 
 if imc < 18.5 :
     print('\033[1;33mABAIXO DO PESO')

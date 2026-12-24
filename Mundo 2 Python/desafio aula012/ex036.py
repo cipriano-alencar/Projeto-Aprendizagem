@@ -1,5 +1,5 @@
 print('\033[31m=\033[m'*35)
-print('\033[1;44m{: ^35}\033[m'.format('DESAFIO 036'))
+print('\033[1;44;30m{: ^35}\033[m'.format('EMPRESTIMO DE CASA'))
 print('\033[31m=\033[m'*35)
 casa = float(input('\033[1;36mQual valor do imovel?\033[1;32mR$\033[31m:\033[m'))
 salario = float(input('\033[1;36mQual valor do seu salário?\033[1;32mR$:\033[m '))
@@ -7,6 +7,8 @@ tempo = float(input('\033[1;36mEm quantos anos predende quitar o imovel?\033[m '
 meses = int(tempo*12)
 prestacaoMX = float((salario*30)/100)
 parcela = float(casa/meses)
+print(parcela)
+print(prestacaoMX)
 if parcela > prestacaoMX:
     print('\033[41;1;30mCOMPRA NEGADA\033[m')
 else:
