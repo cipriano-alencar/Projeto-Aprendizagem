@@ -6,7 +6,7 @@ ano_atual = int(datetime.date.today().year)
 maiores = int(0)
 menores = int(0)
 for c in range(1,8):
-    nascimento = int(input('\033[1;34Ano de nascimento do {}° participante: '.format(c)))
+    nascimento = int(input('\033[1;34mAno de nascimento do {}° participante: '.format(c)))
     if ano_atual-nascimento >= 21 :
         maiores = maiores + 1
     elif ano_atual-nascimento < 0 :
