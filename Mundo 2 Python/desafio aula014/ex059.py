@@ -50,8 +50,13 @@ while num != 5:
             maior = novo
 
     elif num == 3 :
+        print('\033[31;1m-=' * 10)
+        print('')
 
         print('\033[1;32mO Maior valor digitado até o momento foi \033[1;31m{}'.format(maior))
+        print('')
+        print('\033[31;1m-=' * 10)
+
 
 
     elif num == 5 :
@@ -63,5 +68,10 @@ while num != 5:
         print('.')
         sleep(1)
     else:
+        print('\033[31;1m-=' * 10)
+        print('')
         print('\033[1;31mOPÇÃO INVALIDA')
+        print('')
+        print('\033[31;1m-=' * 10)
+
     sleep(3)
