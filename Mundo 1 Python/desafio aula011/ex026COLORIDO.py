@@ -1,0 +1,5 @@
+print('\033[1;31m{:=^60}'.format('\033[1;32mDESAFIO 026\033[1;31m'))
+frase = input('\033[1;32mEscreva uma frase: ').upper()
+print('\033[1;32mA sua frase tem \033[1;31m{}\033[1;32m letras \033[1;31m"A"'.format(frase.count('A')))
+print('\033[1;32mA letra \033[1;31m"A" \033[1;32maparece a primeira vez na posiçao \033[1;31m{}'.format(frase.find('A')))
+print('\033[1;32mA letra \033[1;31m"A" \033[1;32maparece a ultima vez na posiçao\033[1;31m {}'.format(frase.rfind('A')))

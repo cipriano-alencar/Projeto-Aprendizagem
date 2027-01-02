@@ -1,0 +1,5 @@
+print('\033[1;31m{:=^60}'.format('\033[1;32mDESAFIO 027\033[1;31m'))
+nome = input('\033[1;32mDigite seu nome: ').title()
+print('\033[1;32mO seu primeiro nome é :\033[1;31m{}'.format(nome.split()[0]))
+print('\033[1;32mO seu ultimo nome é:\033[1;31m{}'.format(nome.split()[-1]))
+print('\033[1;31m-'*60)

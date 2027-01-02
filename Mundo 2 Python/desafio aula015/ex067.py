@@ -4,15 +4,16 @@ print('\033[1;33m='*30)
 
 numero = 1
 cont = 0
-
-print('digite um numero negativo para parar')
-
+print('\033[1;31m='*30)
+print('''\033[1;31mdigite um numero negativo
+        para parar''')
+print('\033[1;31m=\033[1;32m'*30)
 while numero > 0:
     print('='*30)
-    numero = int(input('Quer ver a tabuada de qual valor ? '))
+    numero = int(input('\033[1;34mQuer ver a tabuada de qual valor ? \033[32;1m'))
     print('=' * 30)
     if numero < 0:
-        print('Tabuada encerrada, Volte Sempre!')
+        print('\033[1;36mTabuada encerrada, Volte Sempre!')
         break
 
     for cont in range (0,11,1):

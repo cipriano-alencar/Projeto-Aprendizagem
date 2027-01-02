@@ -1,0 +1,5 @@
+print('\033[1;31m='*35)
+g = float(input('\033[1;34mInforme a temperatura em \033[1;31m°C\033[1;34m: '))
+f = float((g*1.8)+32)
+print('\033[1;32mA temperatura corresponde:\n\033[1;31m{:^15.2f}°C\n{:^15.2f}°F'.format(g, f))
+print('='*35)

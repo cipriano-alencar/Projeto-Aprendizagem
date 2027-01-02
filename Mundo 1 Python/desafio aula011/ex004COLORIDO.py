@@ -1,0 +1,12 @@
+n = input('\033[1;34mdigite algo: ')
+S =(type(n))
+print('\033[1;31mtrue significa VERDADEIRO')
+print('\033[1;31mfalse significa FALSO')
+print(n,'\033[1;34mé considerado tudo como número?\033[1;31m',(n.isnumeric()))
+print(n,'\033[1;34mé considerado tudo como letra?\033[1;31m',(n.isalpha()))
+print(n,'\033[1;34mé considerado tudo como alfa numérico?(ou seja letra e número)\033[1;31m',(n.isalnum()))
+print(n,'\033[1;34mé considerado tudo como letra minúscula\033[1;31m',(n.islower()))
+print(n,'\033[1;34mé considerado tudo como letra maiúscula\033[1;31m',(n.isupper()))
+print(n,'\033[1;34mé considerado todo espaço em branco?\033[1;31m',(n.isspace()))
+print(n,'\033[1;34mestá capitalizada?(ou seja, misturada em minúscula e maiúscula)\033[1;31m',(n.istitle()))
+

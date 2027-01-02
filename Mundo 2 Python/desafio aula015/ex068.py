@@ -21,7 +21,12 @@ while True :
     if jogador == 'VENCEU':
         valor = int(input(f'Digite o {partidas}° valor: '))
         soma = valor + computador
-        par_ou_impar = str(input('Par ou Impar? [P/I]')).strip().upper()[0]
+        while True:
+            par_ou_impar = str(input('Par ou Impar? [P/I]')).strip().upper()[0]
+            if par_ou_impar != 'P' and par_ou_impar != 'I':
+                print('Digite um Par ou Impar ou P ou I')
+            else:
+                break
         print('=' * 30)
 
         if soma % 2 == 0 and par_ou_impar == 'P':
